@@ -1,0 +1,2 @@
+# Pengondisian
+ditulis tidak
